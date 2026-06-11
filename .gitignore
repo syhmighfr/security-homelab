@@ -1,0 +1,5 @@
+scans/*.xml
+scans/*.gnmap
+*.pcap
+*.cap
+*.log
